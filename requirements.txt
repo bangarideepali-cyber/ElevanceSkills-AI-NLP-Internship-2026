@@ -1,0 +1,11 @@
+numpy>=1.26
+pandas>=2.1
+matplotlib>=3.8
+pillow>=10.0
+torch>=2.2
+torchvision>=0.17
+transformers>=4.40
+datasets>=2.18
+diffusers>=0.27
+accelerate>=0.28
+safetensors>=0.4
